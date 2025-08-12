@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- <form id="myform" action="post" method="post">
+        <label for="name">Name :</label><br>
+        <input class="name" type="text" placeholder="Enter your name">
+        <br>
+        <label for="email">Email : </label><br>
+        <input type="email" name="Email" id="email" placeholder="Enter your name">
+        <br>
+        <label for="phone_number">Phone Number : </label><br>
+        <input type="number" name="phone_number" id="phone_number" placeholder="xxx-xxxxxxx">
+        <br>
+        <label for="Add_Comment">Add Comment : </label><br>
+        <textarea name="comment" id="comment" placeholder="Enter your good comment"></textarea>
+        <br>
+        <input type="submit" value="submit">
+    </form>
+    <script>
+        document.getElementById("myform").addEventListener("submit", function (event) {
+            
+            event.preventDefault();
+
+            processformdata();
+        });
+
+        function processformdata() {
+            console.log("form data processed successfully");
+        }
+    </script> -->
+
+    <h1>Form about your self</h1>
+    <form id="myform" action="index2.html" method="post">
+        <label for="name">Name :</label><br>
+        <input id="name" type="text" placeholder="Enter your name">
+        <br>
+        <label for="email">Email : </label><br>
+        <input type="email" name="Email" id="email" placeholder="Enter your name">
+        <br>
+        <label for="phone_number">Phone Number : </label><br>
+        <input type="number" name="phone_number" id="phone_number" placeholder="xxx-xxxxxxx">
+        <br>
+        <label for="Add_Comment">Add Comment : </label><br>
+        <textarea name="comment" id="comment" placeholder="Enter your good comment" rows="5" cols="20"></textarea>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+    <script>
+        
+        document.getElementById("myform").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const phoneNumber = document.getElementById("phone_number").value;
+            const comment = document.getElementById("comment").value;
+            console.log("Form submitted successfully");
+            console.log("name : ", name);
+            console.log("email : ", email);
+            console.log("Phone Number : ", phoneNumber);
+            console.log("Comment : ", comment);
+        });
+    </script>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
